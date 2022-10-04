@@ -7,8 +7,10 @@ import java.awt.geom.Rectangle2D;
 import javax.swing.JPanel;
 
 /**
+ * Ce composant dessine un carré pouvant être remise à l'échelle.
+ * 
  * @author Tin Pham
- *
+ * 
  */
 public class CarreFlexible extends JPanel {
 	/** numero d'identification pour la serialisation **/

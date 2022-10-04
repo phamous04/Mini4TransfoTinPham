@@ -9,11 +9,14 @@ import javax.swing.JPanel;
 
 /**
  * Ce composant dessine un carre sur un oval, en utilisant une rotation.
+ * 
+ * @author Tin Pham
+ * 
  */
 
 public class CarreSurOval extends JPanel {
+	/** numero d'identification pour la serialisation **/
 	private static final long serialVersionUID = 1L;
-
 	/** diametre horizontal de l'oval en pixels **/
 	private final double DIAM_HORIZ= 80;
 	/** diametre vertical  de l'oval en pixels **/

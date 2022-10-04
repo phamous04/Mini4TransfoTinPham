@@ -15,13 +15,16 @@ import composants.CercleDePastilles;
 import javax.swing.JLabel;
 
 /**
+ * Cette application permet de tester diverses instructions de transformationss
+ * 
  * @author Tin Pham
- * Cette application permet de tester diverses instructions de transformations
- *
+
  */
 
 public class AppTransformations extends JFrame {
+	/** numero d'identification pour la serialisation **/
 	private static final long serialVersionUID = 1L;
+	/** déclaration du panneau de regroupement **/
 	private JPanel contentPane;
 
 	/**

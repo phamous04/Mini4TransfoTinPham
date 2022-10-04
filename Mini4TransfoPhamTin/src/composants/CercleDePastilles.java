@@ -10,11 +10,13 @@ import javax.swing.JPanel;
 
 /**
  * Ce composant dessine un carrre et des pastilles dessinees en cercle.
+ * 
+ * @author Tin Pham
  */
 
 public class CercleDePastilles extends JPanel {
+	/** numero d'identification pour la serialisation **/
 	private static final long serialVersionUID = 1L;
-	
 	/** rayon des petites pastilles, en pixels **/
 	private final double RAYON_PASTILLE = 9;  		
 	/** rayon du grand cercle sur lequel sont disposees les pastilles **/
